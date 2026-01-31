@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     background-color: rgb(54, 53, 53);
+}
+.one{
+    position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 20px;
+    left: 50px;
+}
+.two{
+     position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 40px;
+    left: 50px;
+}
+.three{
+     position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 60px;
+    left: 50px;
+}
+.four{
+     position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 80px;
+    left: 50px;
+}
+.five{
+    position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 100px;
+    left: 50px;
+}
+.six{
+      position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 120px;
+    left: 50px;
+}
+.seven{
+      position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 140px;
+    left: 50px;
+}
+.eight{
+      position: relative;
+    border: 0.3px solid lightgray;
+    width: 300px;
+    height: 350px;
+    background-color:#ffff ;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(247, 244, 244, 0.7);
+    top: 160px;
+    left: 50px;
+}
+h1{
+    font-size: 40px;
+    font-family:  Microsoft JhengHei;
+    position: relative;
+    top: 30px;
+    left: 50px;
+}
+a{
+     position: relative;
+    background-color: black;
+    color: white;
+    padding: 15px 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 20px;
+    left: 90px;
+    top: 70px;
+    border: 0.3px solid black;
+}
+a:hover{
+    background-color: white;
+    color: black;
+}
